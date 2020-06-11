@@ -1,8 +1,11 @@
-Welcome to the Learning-VR wiki!
+# Welcome to the Learning-VR wiki!
 
+# Course Overview
+In this tutorials, we will learn the basics to create VR using [Unity3d](www.unity3d.com), with SteamVR as the Software Development Kit (SDK). All the software is free to use and can be downloaded directly from Unity or STEAM.
 
-# Unity Course Overview
+The advantage of using SteamVR  is that is easy to use, and supports mostly any VR hardware that is compatible with Open Source VR (OSVR) like the HTC Vive or Valve Index headsets.
 
+***
 
 
 ## Intro to Unity
