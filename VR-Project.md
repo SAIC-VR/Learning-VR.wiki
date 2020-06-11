@@ -7,4 +7,19 @@ Tutrorial • 20 min
 1. HMD configured in your computer
 
 
-CreateUnityProject.png
+## Creating a Project 
+
+
+[[https://github.com/SAIC-VR/Learning-VR/blob/master/docs/Images/CreateUnityProject.png|alt=Creating a Uity Project]]
+
+## Adding 2 planes
+
+## Adding 2 cubes
+
+## Adding a sphere
+
+## Adding Materials
+
+## Adding Textures
+
+# Importing SteamVR 
