@@ -12,7 +12,7 @@ The advantage of using SteamVR  is that is easy to use, and supports mostly any 
 * The Unity Interface
    * The Unity Editor
    * Positioning Game  Objects
-* VR environments
+* [VR Project](VR-project)
 	* Creating a Unity project
 	* Building a diorama
 	* Adding VR presence with SteamVR
