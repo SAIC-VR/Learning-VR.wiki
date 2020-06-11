@@ -78,7 +78,7 @@ In the Project panel,
 8. This time, drag the Blue material from the Project panel into the scene and drop it onto the cube. It should now look blue.
 
 
-## Creating a metarial
+## Creating a Material
 Creating a material
 In the Project tab, click on the Create and choose Material
 
@@ -88,7 +88,6 @@ Add the texture to the Albedo
 Select the Floor material from the folder and add the tile texture to the ALbedo Add the grid texture
 Under Tilign settings X 10 Y 10
 Offset X .5 Y .5
-
 
 
 ## Navigating and views
