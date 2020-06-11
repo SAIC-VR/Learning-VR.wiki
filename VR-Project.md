@@ -1,5 +1,19 @@
 Tutrorial • 20 min
 
+## Goal
+
+To create a VR environment with consideration to size and scale in the virtual and physical space. 
+VR character will be implemented at the end of the tutorial.
+
+[[https://github.com/SAIC-VR/Learning-VR/blob/master/docs/Images/vr-diorama.png|alt=VR Diorama]]
+
+## Sample Project 
+
+[VR-diorama.unitypackage](https://github.com/SAIC-VR/Learning-VR/blob/master/VR-diorama.unitypackage)
+
+
+You can download the project and import it into your Unity project by double clicking the downloaded file.
+
 ***
 ## Requirements: 
 1. Unity Installed
