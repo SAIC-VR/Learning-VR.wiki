@@ -38,26 +38,37 @@ You can download the project and import it into your Unity project by double cli
 Adding 2 Cubes & 2 Planes
 > In the Hierarchy panel, click on the Create menu (or main GameObject menu) and choose 3D Object | Cube
 
-### Adding the planes
-Select GameObject | 3D Object | Plane from the menu.
-A default white plane is added to the scene, centered on the ground plane at Position (, , ). (If necessary, select Reset from the Inspector panel's Transform component's gear icon). 
-Name it Floor
-Position X = 0 Y =0  Z = 5
-Name it Wall
-Position X = 0 Y =3  Z = 5
-Rotation X= 270 X 0 Z 270
-Scale X 1 Y 1 Z .6
+### Adding the 2 planes
 
-###  Create a Cube
-Move the cube onto the surface of the ground plane in the Inspector panel, set its 
+To add a plane:
+Select GameObject > 3D Object > Plane from the menu.
+
+> A default white plane is added to the scene, centered on the ground plane at Position (, , ). (If necessary, select Reset from the Inspector panel's Transform component's gear icon). 
+
+* Name it Floor
+* Position X = 0 Y =0  Z = 5
+
+### Add a new plane 
+• Name it Wall
+Position X = 0 Y = 3  Z = 5
+
+Rotation X = 270 X = 0 Z 270
+
+Scale X = 1 Y = 1 Z = .6
+
+### Create a Cube
+Move the cube onto the surface of the ground plane in the Inspector panel, set its transforms as follows:
+
 Position X = -2.5 Y = 0.5:  Z = -2.5 
 Rotation Y = 45 
-Cube 2
+
+### Create a second Cube 
 Position X = -3 Y = 0.5:  Z = 3 
 Rotation (Y = 20 )
-Adding a sphere 
-Select GameObject | 3D Object | Sphere from the menu
-Position X 3.5 Y .5  Z 0
+
+### Create a Sphere 
+• Select GameObject > 3D Object > Sphere from the main menu
+• Position X 3.5 Y .5  Z 0
 
 ---
 ## Saving the scene
@@ -65,7 +76,7 @@ Position X 3.5 Y .5  Z 0
  From the main menu bar, select File | Save Scene and name it Diorama. 2. Also, navigate to File | Save Project for good measure. Note that in the Project panel, the new scene object was saved in the top level Assets folder.
 
 
-### Adding color
+## Adding color
 In the Project panel, 
 
 1. select the top-level Assets folder and select  Create | Folder. Rename the folder to Materials.
